@@ -48,7 +48,7 @@ jobs:
               run: echo "MEET_E2E_RECORDINGS=1" >> "$GITHUB_ENV"
 
             - name: Deploy OpenVidu Local Deployment
-              uses: OpenVidu/actions/start-openvidu-local-deployment@008d2af430b7d6de880dc88fac5400adf2cbd9e3 # v1.0.30
+              uses: OpenVidu/actions/start-openvidu-local-deployment@1c24a66b446d908382f0b2f87c6c53c25040f869 # v1.0.31
               with:
                   ref-openvidu-local-deployment: development
                   openvidu-edition: community
